@@ -1,0 +1,25 @@
+<!-- Noting out because the script isn't working anymore and it doesn't impact the final assignment, but would be nice to have if I can get it to work
+<script>
+let maxSeats = 5;
+
+const form = document.getElementById('reservationForm');
+const seatsLeftText = document.getElementById('seatsLeft');
+const message = document.getElementById('message');
+
+form.addEventListener('submit', function(e) {
+	e.preventDefault();
+
+if (maxSeats > 0) {
+	maxSeats;
+	seatsLeftText.textContent = `Seats left: ${maxSeats}`;
+	message.textContent = "Seat reserved!";
+	}
+
+if (maxSeats === 0) {
+	message.textContent = "All seats are reserved.";
+	form.querySelector('button').disabled = true;
+	}
+
+	form.reset();
+	});
+</script> -->

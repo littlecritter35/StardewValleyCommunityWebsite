@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang=en>
+
+<head>
+<meta charset="UTF-8">
+<title>Pelican Town Community Page: About</title>
+<meta name = "description" content="A community page for the fictional Pelican Town.">
+<link rel="stylesheet" href="StyleSheets.css">
+</head>
+
+<body>
+
+<div class="background-wrapper">
+
+<div class="header-background">
+
+<header> <!-- this will be on every page -->
+<h1 class="page-title"><strong>Pelican Town Community Center</strong></h1>
+
+<nav class="site-nav">
+<ul class="nav-menu">
+<li><a href="PelicanTownHomePage.html">Home</a></li>
+<li><a href="CalendarPages/PelicanTownCalendarPage.html">Calendar</a></li>
+<li><a href="Events/EventsHomePage.html">Events</a></li>
+<!-- <li>Agriculture</li> Placeholder. This may end up being added -->
+<li><a href="Explore/ExploreHomePage.html">Explore Stardew Valley</a></li> <!-- This section will contain all the foraging, fishing, and hunting/adventuring information. -->
+<li><a href="Learn/LessonHomePage.html">Lessons</a></li> <!-- This name will probably change, but I can't think of anything better right now -->
+</ul>
+</nav>
+
+</header>
+
+</div> <!-- closes the header background div -->
+
+<main>
+<div class="about">
+<h2><strong>About this site</strong></h2>
+
+<p>Welcome to this website! This is a fan made site that is supposed to be like a community website for the Community Center in Pelican Town. This is the fifth deliverable in a website creation project. Click on the next two links to find the first two deliverables for this assignment. This is a mix of canon and non-canon content.</p>
+
+<ul class="nav-menu">
+<li><a href="WebDeliverableAssignments/WebDeliverable1.html">Web Deliverable 1</a></li>
+<li><a href="WebDeliverableAssignments/WebDeliverable2.html">Web Deliverable 2</a></li>
+</ul>
+
+<p>Web deliverable 3 was the html code for the website.</p>
+<p>Web deliverable 4 was the skeleton from deliverable 3 combined with the CSS file implemented across the site.</p>
+<p>There have been a few changes done after recieving feedback. An "Under Construction" page has been added to the website. This has been linked to in sections where the formatting would not be visible without the placeholder text that was in Website Deliverable 1 and 2. The text and gif found on the "Under Construction" page have also been added into some of the other web pages that were incomplete, but included previously. This is just to help let users know that the page they are on is not the final product. If the removal of the placeholder text didn't mess with the formatting too much, then it was commented out entirely. I have also deleted the "Index" file from the website folder to help with confusion between what is traditionally the home page and what I have made the home page.</p>
+<p>There were several changes made without any feedback. I always pictured the borders around the text boxes to be like frames, which is what the game has as well. On a few of the section home pages, I have changed the layout to use a display:grid instead. There are other things I would like to change as well, like adding in a searchbar functionality, which I will do when I am able to.</p>
+<p>Overall this has been a challenging but fun process. Links and pictures gave me some issues at first. I had forgotten after reading the text book that "../" needed to be added in to indicate to the browser that it need to go up a folder. I also did not realize that in order for internal links and pictures to work for someone else, they needed to all be included in the same folder. Most of my fun "aha" moments happened while working on the CSS though. I always had a vision of the background I ultimately used and the banner image fading into the background. I still haven't totally figured out how to make the banner image fade to invisible, so I just made it fade to one of the blues towards the top of the background image. This is why the colors don't quite match on a few pages. Despite that, I am very pleased with how it turned out.</p>
+<p>There are a few things that will need to be maintained it this were ever to be a fully implemented site. There would need to be a way to safely store people's contact information from the Lesson's sign up. Right now, the home pages for each of the sections--Explore, Calendar, Events, and eventually Agriculture--are manually set, so those would need to be updated with the "seasons." Current events are also updated manually. Ideally, there must be a way to pull the current events from the calendar with some kind of script to make it a little more automated. Regardless of making some things automated, there will always be reason to manually go in and update the calendars, events, and lessons.</p>
+<p>I think I will continue to play around with this website in my free time to continue developing it and see what all I can do with html and CSS. I do not believe I will continue to make websites professionally (but I will never say never), but there has been a trend with some indie developers to include a website that has additional puzzles for fans to solve. It would be a lot of fun to do something like that. Regardless of what I choose to do, this is a valuable tool to have in my toolkit.</p>
+
+<p>All images were saved from the <a href="https://stardewvalleywiki.com/Stardew_Valley_Wiki">Stardew Valley Official Wiki.</a></p>
+</div> <!-- closes the about tag -->
+
+<!-- This might end up in the footer section on every page, but leaving here for now cuz it's a fun addition :) -->
+<p>
+    <a href="https://jigsaw.w3.org/css-validator/check/referer">
+        <img style="border:0;width:88px;height:31px"
+            src="https://jigsaw.w3.org/css-validator/images/vcss-blue"
+            alt="Valid CSS!">
+    </a>
+</p>
+       
+</main>
+
+<footer> <!-- This will also be repeated on every page -->
+<div class="tip">
+<h4 class="tip-title"><strong>Tip of the day!</strong></h4> <!-- Ideally this will be information that rotates randomly on each page, but I will put filler here for now. -->
+<p class="tip-content">Crops don't grow out of season, so time planting carefully! There's nothing worse than a field full of dead plants!</p>
+</div> <!-- "tip" section end -->
+<br>
+
+<nav class="footer-nav">
+<ul class="nav-menu">
+<!-- <li>Copyright info</li> -->
+<li><a href="About.html">About</a></li>
+<!-- <li>Contact</li> Undecided if I will keep this in, but will build it in for now. -->
+</ul>
+</nav> <!-- End "footer-nav" -->
+</footer>
+</div> <!-- Close background wrapper -->
+</body>
+</html>

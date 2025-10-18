@@ -1,0 +1,433 @@
+body {
+	font-family: sans-serif;
+	color: #310A11;
+}
+
+.background-wrapper {
+	background-image: url(Images/LandscapeBackground.png); 
+	background-size: cover;                 
+	background-repeat: no-repeat;           
+	background-position: center;            
+	min-height: 100vh;                          
+	margin: 0;                              
+}
+
+/*Header section formatting on every page*/
+
+.header-background {
+	position: relative;
+	height: 400px;
+	background-image:
+		linear-gradient(to bottom, rgba(0, 0, 0, 0), rgba(0, 0, 0, 0), #3DB0F8),
+		url(Images/SpringCommunityCenter.png);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-position: center;
+	z-index: 1;
+	margin-bottom: -60px;
+	padding-bottom: 80px;
+}
+
+.page-title {
+	position: absolute;
+	top: 25%;
+	left: 50%;
+	transform: translate(-50%, -50%);
+	color: white;
+	text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+	font-size: 2.5rem;
+	margin: 0;
+	text-align: center;
+	z-index: 2;
+}
+
+.site-nav {
+	position: absolute;                       
+	bottom: 20px;
+	left: 0;
+	width: 100%;
+	background-color: #C5632E;
+	z-index: 5;
+	padding: 15px 0;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.nav-menu {
+	list-style: none;
+	display: flex;               
+	justify-content: center;
+	gap: 20px; 
+	margin: 0;
+	padding: 0;
+}
+
+
+.nav-menu li a {
+	display: block;
+	padding: 15px 20px;
+	color: white;
+	text-decoration: none;
+	border: 20px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	margin: 0 5px;
+	background-color: #C5632E;
+	box-sizing: border-box;
+}
+
+
+.nav-menu li a:hover {
+	background-color: #5D335B;
+}
+
+/* End header section formatting */
+
+/* Footer section */
+
+.tip p {
+	width: 40%;
+	margin: 20px auto;
+	border: 30px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	background-color: #C5632E;
+	color: white;
+	text-align: center;
+}
+
+.footer-nav {  
+	display: flex;                  
+	left: 0;
+	width: 100%;
+	background-color: #C5632E;
+	z-index: 5;
+	padding: 15px 0;
+	box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+	justify-content: flex-start;
+}
+
+/* End footer section */
+
+/*Table container formatting consistent across pages */
+
+.table-container {
+	display: flex;
+	justify-content: center;
+	padding: 20px;
+}
+
+table {
+	table-layout: fixed;
+	width: 80%;
+	border-collapse: separate;
+	border-spacing: 0;
+	font-size: 1rem;
+	background-color: #fff;
+	border: 30px solid transparent;
+	border-image-source: url("Images/StardewValleyFrame.png"); /*Had to do this border image differently, because it wasn't working correctly */
+	border-image-slice: 20; 
+	border-image-repeat: round;
+	border-image-width: 30px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+caption {
+	font-size: 3rem;
+	background-color: #52960F;
+	border: 40px solid transparent;
+	padding: 20px;
+	border-image: url(Images/TitleBorder.png) 70 round;
+	color: white;
+	
+}
+
+thead {
+	background-color: #C5632E;
+	color: white;
+	text-align: center;
+}
+
+th, td {
+	padding: 20px 10px;
+	border: 1px solid #712A22;
+	text-align: center;
+	vertical-align: top;
+	overflow: auto;	
+}
+
+tbody tr:nth-child(even) {
+	background-color: #f9f9f9;
+}
+
+tbody tr:hover {
+	background-color: #f1f1f1;
+}
+
+td img {
+	max-width: 60px;
+	height: auto;
+	display: block;
+	margin: 0 auto 8px auto;
+}
+
+/* End table formatting section */
+
+/* About page formatting */
+
+.about {
+	position: relative;
+	margin-top: 100px;
+	background-color: rgba(197, 99, 46, .75);
+	border: 3px solid #712A22;
+	border-radius: 4px;
+	padding: 20px;
+}
+
+/* End about page formatting */
+
+/* Calendar menu nav formatting */
+
+.calendar-menu {
+	position: relative;
+	margin-top: 100px;
+}
+
+/* End calendar menu nav formatting */
+
+/* Events page formatting */
+
+/*Switched to a grid layout for when more items are added in */
+
+.events-menu {
+	display: grid;
+	grid-template-columns: repeat(3, 1fr);
+	gap: 1rem;
+	list-style: none;
+	padding: 0;
+	max-width: 800px;
+	margin: 0 auto;
+	justify-content: center;
+}
+
+.events-menu li a {
+	display: block;
+	padding: 20px;
+	text-align: center;
+	color: white;
+	text-decoration: none;
+	background-color: #C5632E;
+	border: 20px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+}
+
+.events-menu li a:hover {
+	background-color: #5D335B;
+}
+
+/* End events page formatting */
+
+/* Blockquote found on home page */
+
+blockquote {
+	position: relative;
+	margin-top: 100px;
+	background-color: #C5632E;
+	border: 30px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	color: white;
+	text-align: left;
+}
+
+/* End blockquote formatting */
+
+/* Jump button formatting */
+
+.jump-button {
+	margin: 20px;
+	display: inline-block;
+	background-color: #C5632E;
+	border: 30px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	color: white;
+	padding: 10px 15px;
+	border-radius: 4px;
+	text-decoration: none;
+	font-size: 1rem;
+}
+
+.jump-button:hover {
+	background-color: #5D335B;
+}
+
+/* End jump button formatting */
+
+/* Centered image formatting */
+
+.centered-image {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+}
+
+.centered-image img {
+	max-width: 100%;
+	height: auto;
+}
+
+/* End centered image formatting */
+
+/* Begin form formatting */
+
+.lesson-form {
+	margin-left: 20px;
+	width: 40%;
+	background-color: #C5632E;
+	border: 30px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	display: inline-block;
+}
+
+.lesson-form label {
+	display: inline-block;
+	width: 130px;
+	font-weight: bold;
+	margin-bottom: 10px;
+}
+
+.lesson-form input {
+	display: inline-block;
+	width: 40%;
+	padding: 8px;
+	margin-bottom: 10px;
+	background-color: #FF9651;
+	border: 10px solid transparent;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	font-size: 1rem;
+}
+
+.lesson-form input:focus {
+	background-color: #E8894A;
+}
+
+.lesson-form button {
+	margin-top: 10px;
+	padding: 10px 15px;
+	background-color: #C5632E;
+	border: 10px solid transparent;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	color: white;
+	cursor: pointer;
+}
+
+.lesson-form button:hover {
+	background-color: #5D335B;
+}
+
+/* End form formatting */
+
+/* Begin Explore Grid formatting */
+
+.explore-grid {
+	display: grid;
+	grid-template-columns: repeat(4, 1fr);
+	gap: 1rem;
+	max-width: 800px;
+	margin: 0 auto;
+	justify-content: center;
+	align-content: start;
+}
+.explore-grid div {
+	display: flex;
+	flex-direction: column;
+	align-items: center;   /* centers horizontally */
+	justify-content: center;
+	border: 10px solid transparent;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	background-color: #C5632E;
+}
+
+.explore-grid div a {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	height: 100%;
+	padding: 10px;
+	text-decoration: none;
+	color: white;
+}
+
+.explore-grid div img {
+	max-width: 60px;
+	height: auto;
+	display: block;
+	margin: 0 auto;
+}
+
+.explore-grid div:hover {
+	background-color: #5D335B;
+}
+
+/* End Explore Grid formatting */
+
+.title-img {
+	margin-top: 100px;
+	font-size: 3rem;
+	color: white;
+	background-color: #52960F;
+	border: 3px solid #133424;
+	border-radius: 4px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+}
+
+.note {
+	background-color: #FF9651;
+	border: 10px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	padding: 10px 10px;
+	color: white;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	max-width: 400px;
+}
+
+.section {
+	margin: 20px;
+	width: 80%;
+	background-color: #C66982;
+	border: 30px solid transparent;
+	padding: 15px;
+	border-image: url(Images/StardewValleyFrame.png) 30 round;
+	font-size: 1rem;
+	color: white;
+	padding: 10px;
+}
+
+main {
+	position: relative;
+	margin-top: 100px;
+}
+
+h1, h2, h3, h4 {
+	border: 40px solid transparent;
+	padding: 20px;
+	border-image: url(Images/TitleBorder.png) 70 round;
+	background-color: #52960F;
+	color: white;
+	min-width: 200px;
+	margin: 20px auto;
+	text-align: center;
+	display: table;
+	justify-content: center;
+}
+

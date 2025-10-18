@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang=en>
+
+<head>
+<meta charset="UTF-8">
+<title>Pelican Town Community Page: Home</title>
+<meta name = "description" content="A community page for the fictional Pelican Town.">
+</head>
+
+<body>
+
+<header> <!-- this will be on every page -->
+<h1><strong>Pelican Town Community Center</strong></h1>
+<nav><!-- This will be set up like a horizontal menu bar, but it will be an unordered list for now. -->
+<ul>
+<li><a href="../PelicanTownHomePage.html">Home</a></li>
+<li><a href="../CalendarPages/PelicanTownCalendarPage.html">Calendar</a></li>
+<li><a href="../Events/EventsHomePage.html">Events</a></li>
+<li>Agriculture</li>
+<li><a href="ExploreHomePage.html">Explore Stardew Valley</a></li> <!-- This section will contain all the foraging, fishing, and hunting/adventuring information. -->
+<li><a href="../Learn/LessonHomePage.html"Lessons</a></li> <!-- This name will probably change, but I can't think of anything better right now -->
+</ul>
+</nav>
+</header>
+
+<nav>
+<ul>
+<li>Spring</li>
+<li>Summer</li>
+<li><a href="Explore_Fall.html">Fall</a></li>
+<li>Winter</li>
+</ul>
+</nav>
+
+<img src="../Images/Map.png" alt="Map of Stardew Valley">
+<h2><strong>Explore Stardew Valley and Pelican Town through the seasons!</strong></h2>
+<p>Pelican Town and the surrounding Stardew Valley has much to offer to locals and visitors alike! From fishing, to foraging, to hunting down monsters, you will find all the resources you need here.</p>
+<p>Explore the mystical Cinder Sap forest, climb the mountain and test your mettle in the mines, or troll the beach for shells and shellfish. There is plenty of activities to choose from.</p>
+
+<table>
+<caption>Fishing</caption>
+<thead>
+<tr>
+	<th></th>
+	<th></th>
+	<th></th>
+	<th></th>
+	<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+</tbody>
+</table>
+
+<table>
+<caption>Foraging</caption>
+<thead>
+<tr>
+	<th></th>
+	<th></th>
+	<th></th>
+	<th></th>
+	<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+<tr>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+	<td></td>
+</tr>
+</tbody>
+</table>
+
+<p>Head on over to the <a href="https://stardewvalleywiki.com/Adventurer%27s_Guild">Adventure Guild's</a> site for more information on local monsters and hunting opportunities!</p>
+
+
+<footer> <!-- This will also be repeated on every page -->
+<h4><strong>Tip of the day!</strong></h4> <!-- Ideally this will be information that rotates randomly on each page, but I will put filler here for now. -->
+<p>Crops don't grow out of season, so time planting carefully! There's nothing worse than a field full of dead plants!</p>
+
+<br>
+
+<ul>
+<li>Copyright info</li>
+<li>About</li> <!-- This will link to an about page -->
+<li>Contact</li> <!-- Undecided if I will keep this in, but will build it in for now. -->
+</ul>
+</footer>
+
+</body>
+</html>

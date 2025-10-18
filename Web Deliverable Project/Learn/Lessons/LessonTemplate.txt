@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang=en>
+
+<head>
+<meta charset="UTF-8">
+<title>Pelican Town Community Page: Home</title>
+<meta name = "description" content="A community page for the fictional Pelican Town.">
+</head>
+
+<body>
+
+<header> <!-- this will be on every page -->
+<h1><strong>Pelican Town Community Center</strong></h1>
+<nav><!-- This will be set up like a horizontal menu bar, but it will be an unordered list for now. -->
+<ul>
+<li><a href="PelicanTownHomePage.html">Home</a></li>
+<li><a href="CalendarPages/PelicanTownCalendarPage.html">Calendar</a></li>
+<li><a href="Events/EventsHomePage.html">Events</a></li>
+<li>Agriculture</li>
+<li>Explore Stardew Valley</li> <!-- This section will contain all the foraging, fishing, and hunting/adventuring information. -->
+<li>Lessons</li> <!-- This name will probably change, but I can't think of anything better right now -->
+</ul>
+</nav>
+</header>
+
+<h2><strong>Learn at Your Local Community Center!</strong></h2>
+
+<h3><strong>Lesson Name</strong></h3>
+<p>Lesson description</p>
+<p>Lesson price</p>
+<br>
+<br>
+
+<h2>Reserve Your Seat</h2>
+  <p id="seatsLeft">Seats left: 5</p>
+
+  <form id="reservationForm">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" required>
+
+    <button type="submit">Reserve</button>
+  </form>
+
+  <div id="message"></div>
+
+  <script>
+    let maxSeats = 5;
+
+    const form = document.getElementById('reservationForm');
+    const seatsLeftText = document.getElementById('seatsLeft');
+    const message = document.getElementById('message');
+
+    form.addEventListener('submit', function(e) {
+      e.preventDefault();
+
+      if (maxSeats > 0) {
+        maxSeats--;
+        seatsLeftText.textContent = `Seats left: ${maxSeats}`;
+        message.textContent = "Seat reserved!";
+      }
+
+      if (maxSeats === 0) {
+        message.textContent = "All seats are reserved.";
+        form.querySelector('button').disabled = true;
+      }
+
+      form.reset();
+    });
+  </script>
+<br>
+<br>
+<p>Note: Lesson costs must be paid prior to the time of the lesson. Payment can be made at the community center or directly to the teacher.</p>
+
+<footer> <!-- This will also be repeated on every page -->
+<h4><strong>Tip of the day!</strong></h4> <!-- Ideally this will be information that rotates randomly on each page, but I will put filler here for now. -->
+<p>Crops don't grow out of season, so time planting carefully! There's nothing worse than a field full of dead plants!</p>
+
+<br>
+
+<ul>
+<li>Copyright info</li>
+<li>About</li> <!-- This will link to an about page -->
+<li>Contact</li> <!-- Undecided if I will keep this in, but will build it in for now. -->
+</ul>
+</footer>
+
+</body>
+</html>

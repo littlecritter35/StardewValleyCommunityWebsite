@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang=en>
+
+<head>
+<meta charset="UTF-8">
+<title>Pelican Town Community Page: Lesson:: Home</title>
+<meta name = "description" content="A community page for the fictional Pelican Town.">
+<link rel="stylesheet" href="../../StyleSheets.css">
+</head>
+
+<body>
+
+<div class="background-wrapper">
+
+<div class="header-background">
+
+<header> <!-- this will be on every page -->
+<h1 class="page-title"><strong>Pelican Town Community Center</strong></h1>
+
+<nav class="site-nav">
+<ul class="nav-menu">
+<li><a href="../../PelicanTownHomePage.html">Home</a></li>
+<li><a href="../../CalendarPages/PelicanTownCalendarPage.html">Calendar</a></li>
+<li><a href="../../Events/EventsHomePage.html">Events</a></li>
+<!-- <li>Agriculture</li> Placeholder. This may end up being added -->
+<li><a href="../../Explore/ExploreHomePage.html">Explore Stardew Valley</a></li> <!-- This section will contain all the foraging, fishing, and hunting/adventuring information. -->
+<li><a href="../../Learn/LessonHomePage.html">Lessons</a></li> <!-- This name will probably change, but I can't think of anything better right now -->
+</ul>
+</nav>
+
+</header>
+
+</div> <!-- closes the header background div -->
+
+<main>
+
+<h2><strong>Learn at Your Local Community Center!</strong></h2>
+
+<div class="title-img">
+<strong>Cooking with Gus: Maki Roll</strong>
+<img src="../../Images/Dishes/Maki_Roll.png" alt="Cartoon picture of a maki roll">
+</div> <!-- closes title img -->
+
+<div class="section">
+<p>Learn from Pelican Town's very own chef extraordinaire, Gus of the Stardrop Salloon! In this lesson, you will learn everything you need to know to make maki rolls from scratch. All ingredients and materials will be provided, and you will take home the recipe card.</p>
+<p>Time: Fall 8, 6:00pm.
+<p>Lesson price: 300g</p><!-- This is the price for the recipe in the game -->
+</div> <!-- was originally <section> but the validator didn't like it, so it is now a div class named section -->
+
+<h2>Reserve Your Seat</h2>
+<p id="seatsLeft" class="note">Seats left: 5</p> <!-- Will leave this here for now, but this will ideally not be visible -->
+<div class="lesson-form">
+<form id="Reservation-Form" class="reservation-form">
+	<label for="name">Full Name:</label>
+	<input type="text" id="name" required>
+<br>
+	<label for="email">Email:</label>
+	<input type="text" id="email" required>
+<br>
+	<label for="phonenumber">Phone Number:</label>
+	<input type="text" id="phonenumber" required>
+<br>
+	<button type="submit">Reserve</button>
+</form>
+</div> <!-- end lesson form class -->
+
+<p class="note">Note: Lesson costs must be paid prior to the time of the lesson. Payment can be made at the community center or directly to the teacher.</p>
+
+</main>
+
+<footer> <!-- This will also be repeated on every page -->
+<div class="tip">
+<h4 class="tip-title"><strong>Tip of the day!</strong></h4> <!-- Ideally this will be information that rotates randomly on each page, but I will put filler here for now. -->
+<p class="tip-content">Crops don't grow out of season, so time planting carefully! There's nothing worse than a field full of dead plants!</p>
+</div> <!-- "tip" section end -->
+<br>
+
+<nav class="footer-nav">
+<ul class="nav-menu">
+<!-- <li>Copyright info</li> -->
+<li><a href="../../About.html">About</a></li>
+<!-- <li>Contact</li> Undecided if I will keep this in, but will build it in for now. -->
+</ul>
+</nav> <!-- End "footer-nav" -->
+</footer>
+</div> <!-- Close background wrapper -->
+</body>
+</html>
